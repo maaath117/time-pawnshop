@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07151c">
+<title>时间当铺 · 第十三任掌柜</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="dust" aria-hidden="true"></div>
+<header>
+  <h1><svg viewBox="0 0 44 55" aria-hidden="true"><path d="M22 1 42 15V40L22 54 2 40V15Z M9 12H35M9 43H35M12 12Q12 22 22 27Q32 32 32 43H12Q12 32 22 27Q32 22 32 12"/><path d="M16 18H28L22 24ZM15 41H29L22 35Z" fill="currentColor"/></svg><span>时间当铺<small>THE TIME PAWNSHOP</small></span></h1>
+  <div id="meters"></div>
+  <nav><button data-act="undo" title="回溯上一笔" id="undo"></button><button data-act="save" title="存档与读档" aria-label="存档与读档"></button><button data-act="help" title="当铺指南" aria-label="当铺指南"></button></nav>
+</header>
+<main id="scene"></main>
+<footer id="dock"></footer>
+<dialog id="modal" aria-labelledby="heading"><section><div class="bar"><h2 id="heading"></h2><button data-act="close" aria-label="关闭">×</button></div><div id="body"></div></section></dialog>
+<div id="toast" role="status"></div>
+<script src="engine.js"></script><script src="art.js"></script><script src="ui.js"></script>
+</body></html>
